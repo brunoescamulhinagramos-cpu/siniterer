@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GCS Spectral Synthesizer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app__header">
+        <div>
+          <p class="app__label">GCS</p>
+          <h1>Spectral Synthesizer</h1>
+        </div>
+        <div class="status">
+          <span class="status__dot"></span>
+          <span>Session: Cosmos 01</span>
+        </div>
+      </header>
+
+      <main class="app__main">
+        <section class="panel display">
+          <div class="display__top">
+            <div>
+              <p class="panel__eyebrow">Spectral View</p>
+              <h2>Harmonic Field</h2>
+            </div>
+            <div class="display__meta">
+              <span>Wave Table: Aurora</span>
+              <span>Key: A Minor</span>
+            </div>
+          </div>
+          <div class="spectrum">
+            <div class="spectrum__grid">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="spectrum__bars">
+              <div style="height: 58%"></div>
+              <div style="height: 75%"></div>
+              <div style="height: 42%"></div>
+              <div style="height: 80%"></div>
+              <div style="height: 60%"></div>
+              <div style="height: 88%"></div>
+              <div style="height: 35%"></div>
+              <div style="height: 70%"></div>
+              <div style="height: 50%"></div>
+              <div style="height: 92%"></div>
+            </div>
+            <div class="spectrum__pulse"></div>
+          </div>
+          <div class="display__footer">
+            <div class="chip">Granular FX: Nebula</div>
+            <div class="chip">Stereo Spread: 64%</div>
+            <div class="chip">Reverb Depth: 38%</div>
+          </div>
+        </section>
+
+        <section class="panel controls">
+          <div class="panel__header">
+            <p class="panel__eyebrow">Modulation Matrix</p>
+            <h2>Macro Controls</h2>
+          </div>
+          <div class="knob-grid">
+            <div class="knob">
+              <span>Texture</span>
+              <div class="knob__dial" style="--value: 220deg;"></div>
+              <p>62%</p>
+            </div>
+            <div class="knob">
+              <span>Spectral Drift</span>
+              <div class="knob__dial" style="--value: 310deg;"></div>
+              <p>78%</p>
+            </div>
+            <div class="knob">
+              <span>Formant</span>
+              <div class="knob__dial" style="--value: 180deg;"></div>
+              <p>45%</p>
+            </div>
+            <div class="knob">
+              <span>Shimmer</span>
+              <div class="knob__dial" style="--value: 260deg;"></div>
+              <p>69%</p>
+            </div>
+          </div>
+          <div class="sliders">
+            <label>
+              <span>Resonance</span>
+              <input type="range" value="64" />
+            </label>
+            <label>
+              <span>Harmonic Blur</span>
+              <input type="range" value="52" />
+            </label>
+            <label>
+              <span>Temporal Flux</span>
+              <input type="range" value="71" />
+            </label>
+          </div>
+        </section>
+
+        <section class="panel side">
+          <div class="panel__header">
+            <p class="panel__eyebrow">Performance</p>
+            <h2>Sequencer</h2>
+          </div>
+          <div class="sequence">
+            <div class="sequence__row">
+              <span>01</span>
+              <div class="sequence__steps">
+                <button class="active">A</button>
+                <button>G</button>
+                <button>F</button>
+                <button class="active">C</button>
+                <button>D</button>
+                <button class="active">E</button>
+                <button>G</button>
+                <button class="active">A</button>
+              </div>
+            </div>
+            <div class="sequence__row">
+              <span>02</span>
+              <div class="sequence__steps">
+                <button>G</button>
+                <button class="active">A</button>
+                <button>F</button>
+                <button class="active">D</button>
+                <button>E</button>
+                <button class="active">C</button>
+                <button>G</button>
+                <button class="active">F</button>
+              </div>
+            </div>
+          </div>
+          <div class="transport">
+            <button class="transport__play">Play</button>
+            <div class="transport__info">
+              <span>BPM 112</span>
+              <span>1/16 Sync</span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <section class="panel keyboard">
+        <div class="panel__header">
+          <p class="panel__eyebrow">Chromatic Input</p>
+          <h2>Adaptive Keyboard</h2>
+        </div>
+        <div class="keys">
+          <button class="key black"></button>
+          <button class="key white">C</button>
+          <button class="key black"></button>
+          <button class="key white">D</button>
+          <button class="key black"></button>
+          <button class="key white">E</button>
+          <button class="key white">F</button>
+          <button class="key black"></button>
+          <button class="key white">G</button>
+          <button class="key black"></button>
+          <button class="key white">A</button>
+          <button class="key black"></button>
+          <button class="key white">B</button>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
